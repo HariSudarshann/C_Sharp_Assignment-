@@ -1,0 +1,14 @@
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/SupportTicketApp/bin/Debug/net10.0/SupportTicketApp
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/SupportTicketApp/bin/Debug/net10.0/SupportTicketApp.deps.json
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/SupportTicketApp/bin/Debug/net10.0/SupportTicketApp.runtimeconfig.json
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/SupportTicketApp/bin/Debug/net10.0/SupportTicketApp.dll
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/SupportTicketApp/bin/Debug/net10.0/SupportTicketApp.pdb
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/SupportTicketApp/obj/Debug/net10.0/SupportTicketApp.GeneratedMSBuildEditorConfig.editorconfig
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/SupportTicketApp/obj/Debug/net10.0/SupportTicketApp.AssemblyInfoInputs.cache
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/SupportTicketApp/obj/Debug/net10.0/SupportTicketApp.AssemblyInfo.cs
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/SupportTicketApp/obj/Debug/net10.0/SupportTicketApp.csproj.CoreCompileInputs.cache
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/SupportTicketApp/obj/Debug/net10.0/SupportTicketApp.dll
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/SupportTicketApp/obj/Debug/net10.0/refint/SupportTicketApp.dll
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/SupportTicketApp/obj/Debug/net10.0/SupportTicketApp.pdb
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/SupportTicketApp/obj/Debug/net10.0/SupportTicketApp.genruntimeconfig.cache
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/SupportTicketApp/obj/Debug/net10.0/ref/SupportTicketApp.dll

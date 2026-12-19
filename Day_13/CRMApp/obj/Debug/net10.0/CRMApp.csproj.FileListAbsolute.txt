@@ -1,0 +1,14 @@
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/CRMApp/bin/Debug/net10.0/CRMApp
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/CRMApp/bin/Debug/net10.0/CRMApp.deps.json
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/CRMApp/bin/Debug/net10.0/CRMApp.runtimeconfig.json
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/CRMApp/bin/Debug/net10.0/CRMApp.dll
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/CRMApp/bin/Debug/net10.0/CRMApp.pdb
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/CRMApp/obj/Debug/net10.0/CRMApp.GeneratedMSBuildEditorConfig.editorconfig
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/CRMApp/obj/Debug/net10.0/CRMApp.AssemblyInfoInputs.cache
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/CRMApp/obj/Debug/net10.0/CRMApp.AssemblyInfo.cs
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/CRMApp/obj/Debug/net10.0/CRMApp.csproj.CoreCompileInputs.cache
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/CRMApp/obj/Debug/net10.0/CRMApp.dll
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/CRMApp/obj/Debug/net10.0/refint/CRMApp.dll
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/CRMApp/obj/Debug/net10.0/CRMApp.pdb
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/CRMApp/obj/Debug/net10.0/CRMApp.genruntimeconfig.cache
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/CRMApp/obj/Debug/net10.0/ref/CRMApp.dll

@@ -1,0 +1,14 @@
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/LoanEligibilityApp/bin/Debug/net10.0/LoanEligibilityApp
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/LoanEligibilityApp/bin/Debug/net10.0/LoanEligibilityApp.deps.json
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/LoanEligibilityApp/bin/Debug/net10.0/LoanEligibilityApp.runtimeconfig.json
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/LoanEligibilityApp/bin/Debug/net10.0/LoanEligibilityApp.dll
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/LoanEligibilityApp/bin/Debug/net10.0/LoanEligibilityApp.pdb
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/LoanEligibilityApp/obj/Debug/net10.0/LoanEligibilityApp.GeneratedMSBuildEditorConfig.editorconfig
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/LoanEligibilityApp/obj/Debug/net10.0/LoanEligibilityApp.AssemblyInfoInputs.cache
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/LoanEligibilityApp/obj/Debug/net10.0/LoanEligibilityApp.AssemblyInfo.cs
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/LoanEligibilityApp/obj/Debug/net10.0/LoanEligibilityApp.csproj.CoreCompileInputs.cache
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/LoanEligibilityApp/obj/Debug/net10.0/LoanEligibilityApp.dll
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/LoanEligibilityApp/obj/Debug/net10.0/refint/LoanEligibilityApp.dll
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/LoanEligibilityApp/obj/Debug/net10.0/LoanEligibilityApp.pdb
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/LoanEligibilityApp/obj/Debug/net10.0/LoanEligibilityApp.genruntimeconfig.cache
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/LoanEligibilityApp/obj/Debug/net10.0/ref/LoanEligibilityApp.dll

@@ -1,0 +1,14 @@
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/InsuranceManagement/bin/Debug/net10.0/InsuranceManagement
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/InsuranceManagement/bin/Debug/net10.0/InsuranceManagement.deps.json
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/InsuranceManagement/bin/Debug/net10.0/InsuranceManagement.runtimeconfig.json
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/InsuranceManagement/bin/Debug/net10.0/InsuranceManagement.dll
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/InsuranceManagement/bin/Debug/net10.0/InsuranceManagement.pdb
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/InsuranceManagement/obj/Debug/net10.0/InsuranceManagement.GeneratedMSBuildEditorConfig.editorconfig
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/InsuranceManagement/obj/Debug/net10.0/InsuranceManagement.AssemblyInfoInputs.cache
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/InsuranceManagement/obj/Debug/net10.0/InsuranceManagement.AssemblyInfo.cs
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/InsuranceManagement/obj/Debug/net10.0/InsuranceManagement.csproj.CoreCompileInputs.cache
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/InsuranceManagement/obj/Debug/net10.0/InsuranceManagement.dll
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/InsuranceManagement/obj/Debug/net10.0/refint/InsuranceManagement.dll
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/InsuranceManagement/obj/Debug/net10.0/InsuranceManagement.pdb
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/InsuranceManagement/obj/Debug/net10.0/InsuranceManagement.genruntimeconfig.cache
+/home/hari_sudarshan/Documents/Hexaware_C#_Training/C#_Assignments/InsuranceManagement/obj/Debug/net10.0/ref/InsuranceManagement.dll
