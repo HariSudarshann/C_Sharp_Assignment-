@@ -1,0 +1,13 @@
+C:\Users\haris\Downloads\Hexaware_C#_Training\Hexaware_C#_Training\C#_Assignments\Day_18\LoanRulesTestSuite\LoanRules\bin\Debug\net10.0\LoanRules.deps.json
+C:\Users\haris\Downloads\Hexaware_C#_Training\Hexaware_C#_Training\C#_Assignments\Day_18\LoanRulesTestSuite\LoanRules\bin\Debug\net10.0\LoanRules.dll
+C:\Users\haris\Downloads\Hexaware_C#_Training\Hexaware_C#_Training\C#_Assignments\Day_18\LoanRulesTestSuite\LoanRules\bin\Debug\net10.0\LoanRules.pdb
+C:\Users\haris\Downloads\Hexaware_C#_Training\Hexaware_C#_Training\C#_Assignments\Day_18\LoanRulesTestSuite\LoanRules\obj\Debug\net10.0\LoanRules.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\haris\Downloads\Hexaware_C#_Training\Hexaware_C#_Training\C#_Assignments\Day_18\LoanRulesTestSuite\LoanRules\obj\Debug\net10.0\LoanRules.AssemblyInfoInputs.cache
+C:\Users\haris\Downloads\Hexaware_C#_Training\Hexaware_C#_Training\C#_Assignments\Day_18\LoanRulesTestSuite\LoanRules\obj\Debug\net10.0\LoanRules.AssemblyInfo.cs
+C:\Users\haris\Downloads\Hexaware_C#_Training\Hexaware_C#_Training\C#_Assignments\Day_18\LoanRulesTestSuite\LoanRules\obj\Debug\net10.0\LoanRules.csproj.CoreCompileInputs.cache
+C:\Users\haris\Downloads\Hexaware_C#_Training\Hexaware_C#_Training\C#_Assignments\Day_18\LoanRulesTestSuite\LoanRules\obj\Debug\net10.0\LoanRules.sourcelink.json
+C:\Users\haris\Downloads\Hexaware_C#_Training\Hexaware_C#_Training\C#_Assignments\Day_18\LoanRulesTestSuite\LoanRules\obj\Debug\net10.0\LoanRules.dll
+C:\Users\haris\Downloads\Hexaware_C#_Training\Hexaware_C#_Training\C#_Assignments\Day_18\LoanRulesTestSuite\LoanRules\obj\Debug\net10.0\refint\LoanRules.dll
+C:\Users\haris\Downloads\Hexaware_C#_Training\Hexaware_C#_Training\C#_Assignments\Day_18\LoanRulesTestSuite\LoanRules\obj\Debug\net10.0\LoanRules.pdb
+C:\Users\haris\Downloads\Hexaware_C#_Training\Hexaware_C#_Training\C#_Assignments\Day_18\LoanRulesTestSuite\LoanRules\obj\Debug\net10.0\ref\LoanRules.dll
+C:\Users\haris\Downloads\Hexaware_C#_Training\Hexaware_C#_Training\C#_Assignments\Day_18\LoanRulesTestSuite\LoanRules\obj\Debug\net10.0\LoanRules.csproj.Up2Date
