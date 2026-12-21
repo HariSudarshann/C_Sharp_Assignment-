@@ -4,7 +4,6 @@
 Host a C# order-management application and SQL Server 2025 database with a peak target of 5,000 concurrent users during sales events. Azure is the primary platform. The supplied application is a sample read-only order API because the existing application was not provided.
 
 ## Task 1 – Deployment architecture (Azure)
-![Azure deployment architecture](architecture.svg)
 
 
 ```mermaid
